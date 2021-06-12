@@ -1,3 +1,3 @@
-# Design Docs
+## Design Docs
 
-[First Start Workflow](https://github.com/rsouth/devswap/wiki/First-Start-Workflow)
+* [First Start Workflow](https://github.com/rsouth/devswap/wiki/First-Start-Workflow)
